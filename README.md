@@ -10,7 +10,7 @@ Properties of the dataset: <br/>
 • Size of image : 227 x 227 <br/>
 • More than 41,790 images in total <br/>
 
-##  Our implementation consists of the following steps: <br/>
+##  Implementation consists of the following steps: <br/>
 • Extracting facial landmarks using dlib  <br/>
 • Calculating various ratios that are considered to be the estimators of the drowsiness level of an individual <br/>
    ### The various ratios used were: <br/>
